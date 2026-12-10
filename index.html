@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Quote Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="quote-card">
+      <span class="badge" id="quote-category">Motivation</span>
+      <blockquote class="quote-text" id="quote-text">
+        "Loading inspiration..."
+      </blockquote>
+      <p class="quote-author" id="quote-author">— Author</p>
+
+      <div class="actions">
+        <button id="copy-btn" class="btn secondary" title="Copy quote">
+          Copy Quote
+        </button>
+        <button id="new-quote-btn" class="btn primary">
+          New Quote
+        </button>
+      </div>
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
